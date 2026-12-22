@@ -1,6 +1,6 @@
 # Entry-Level Legal Jobs
 
-**1,229 open roles at 227 employers** · updated December 22, 2026
+**1,235 open roles at 229 employers** · updated December 22, 2026
 
 Legal roles open to students and new grads or asking for two years or less: paralegal, legal assistant, case clerk, compliance analyst and junior associate roles.
 
@@ -433,7 +433,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper/1l-summer?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) | U.S. Summer Program - Real Estate Candidates (JD Year 2029) | New York +more | 1L | 2026-12-11 | [Apply](https://www.bellavego.com/jobs/dla-piper-u-s-summer-program-real-estate-candidates-jd-year-2029-b8be805?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper/1l-summer?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) | U.S. Summer Program - Tax Candidates (JD Year 2029) | New York +more | 1L | 2026-12-11 | [Apply](https://www.bellavego.com/jobs/dla-piper-u-s-summer-program-tax-candidates-jd-year-2029-803f46e?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
 
-…and 829 more on [BellAveGo](https://www.bellavego.com/law/entry-level?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs).
+…and 835 more on [BellAveGo](https://www.bellavego.com/law/entry-level?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs).
 
 ## How this list works
 
