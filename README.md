@@ -1,6 +1,6 @@
 # Entry-Level Legal Jobs
 
-**1,272 open roles at 261 employers** · updated December 22, 2026
+**1,272 open roles at 261 employers** · updated December 23, 2026
 
 Legal roles open to students and new grads or asking for two years or less: paralegal, legal assistant, case clerk, compliance analyst and junior associate roles.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Morgan and Morgan (127), Lewis Brisbois (76), Marshall Dennehey (63), Quintairos Prieto (60), Greenberg Traurig (43), DLA Piper (35), Beacon Hill Staffing Group (via Beacon Hill Staffing) (26), Morrison Foerster (26)
 
-**163 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs).
+**161 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/entry-level?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs).
 
@@ -197,8 +197,8 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Leasing Compliance Manager | Jacksonville | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
 | *Members only* | Paralegal II - Connecticut | Hartford | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
 | *Members only* | Paralegal II - Sacramento | Sacramento | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
-| *Members only* | General Liability Pre Suit Attorney | Los Angeles | 1+ yr | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
-| *Members only* | Intellectual Property Legal Assistant - Professional Apprenticeship | Washington | 0-2 yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) | General Liability Pre Suit Attorney | Los Angeles | 1+ yr | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/morgan-and-morgan-general-liability-pre-suit-attorney-3ec3a86?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
+| Hylton-Rodic Law | Intellectual Property Legal Assistant - Professional Apprenticeship | Washington | 0-2 yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/hylton-rodic-law-intellectual-property-legal-assistant-professional-apprenticeship-0e40c3b?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
 | [EY](https://www.bellavego.com/firms/ey?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) | Financial Services Risk Management, Structured Finance - Transactions, Senior | New York | 1+ yr | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/ey-financial-services-risk-management-structured-finance-transactions-sen-d8d627b?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
 | Primerica | Internet Compliance Analyst 2 | Duluth | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/primerica-internet-compliance-analyst-2-d24815b?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
 | [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) | Expert Trial Attorney, Insurance Defense (Hybrid - Massachusetts) | USA - MA (Remote) | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/allstate-expert-trial-attorney-insurance-defense-hybrid-massachusetts-5176ff5?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs) |
