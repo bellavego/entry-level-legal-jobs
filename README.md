@@ -34,7 +34,7 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (2
 
 **A free account opens 28 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/entry-level?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.top-new) or [the titles below](#new-in-the-last-3-days-28). Sign in with Google, no card.
 
-**Closest lists:** [Paralegal and Legal Jobs That Don't Require a JD](https://github.com/bellavego/paralegal-jobs-no-jd) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027)
+**Closest lists:** [Paralegal and Legal Jobs That Don't Require a JD](https://github.com/bellavego/paralegal-jobs-no-jd) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs) · [Washington DC Law Jobs](https://github.com/bellavego/dc-law-jobs) · [Chicago Law Jobs](https://github.com/bellavego/chicago-law-jobs) · [Boston Law Jobs](https://github.com/bellavego/boston-law-jobs) · [Texas Law Jobs](https://github.com/bellavego/texas-law-jobs) · [Atlanta Law Jobs](https://github.com/bellavego/atlanta-law-jobs) · [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs) · [California Law Jobs](https://github.com/bellavego/california-law-jobs)
 
 **1,596 open postings from 412 employers on our board** (1,243 different jobs; some are posted once per office).
 
@@ -528,8 +528,8 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [Summer 2027 Legal Internships in Washington, DC](../../../summer-2027-legal-internships-dc)
 - [2L Summer Associate Programs, Summer 2028](../../../2l-summer-associate-2028)
 - [Public Interest Law Internships, Summer 2027](../../../public-interest-law-internships-2027)
+- [Finance and Law Internship Deadlines 2027](../../../finance-law-internship-deadlines-2027)
 - [Law Firm Attorney Jobs](../../../law-firm-attorney-jobs)
-- [Florida Legal Jobs](../../../florida-legal-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
