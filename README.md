@@ -2,7 +2,7 @@
 
 Legal roles open to students and new grads or asking for two years or less: paralegal, legal assistant, case clerk, compliance analyst and junior associate roles.
 
-**1,215 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/entry-level?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.top-search).
+**1,215 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/entry-level?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 21 newest roles here now ([titles](#new-in-the-last-3-days-21)).
 
@@ -25,17 +25,11 @@ Jump to: [New in the last 3 days (21)](#new-in-the-last-3-days-21)
 - [Law Clerk](https://www.bellavego.com/jobs/keches-law-group-law-clerk-2fa3d3e?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.top-free) · Keches Law Group · Milton, MA · $44K-$48K a year · posted Dec 28
 - [Workers' Compensation Attorney](https://www.bellavego.com/jobs/morgan-and-morgan-workers-compensation-attorney-9762980?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.top-free) · Morgan and Morgan · Greenville, SC · posted Dec 28
 
-**Closest lists:** [Paralegal and Legal Jobs That Don't Require a JD](https://github.com/bellavego/paralegal-jobs-no-jd) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs) · [Washington DC Law Jobs](https://github.com/bellavego/dc-law-jobs) · [Chicago Law Jobs](https://github.com/bellavego/chicago-law-jobs) · [Boston Law Jobs](https://github.com/bellavego/boston-law-jobs) · [Texas Law Jobs](https://github.com/bellavego/texas-law-jobs) · [Atlanta Law Jobs](https://github.com/bellavego/atlanta-law-jobs) · [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs) · [California Law Jobs](https://github.com/bellavego/california-law-jobs)
-
-**[Which cities have entry-level paralegal jobs open?](https://www.bellavego.com/answers/entry-level-paralegal-jobs-by-city?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.answer)** As of December 31, 2026, BellAveGo lists 53 starter paralegal, legal assistant and case manager jobs at 22 employers, in 47 cities.
-
-**1,596 open postings from 412 employers on our board** (1,236 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Marshall Dennehey (52), Morgan and Morgan (39), Greenberg Traurig (37), DLA Piper (28), Morrison Foerster (26), Lewis Brisbois (18). 669 postings state pay and 169 state a closing date.
+**Closest lists:** [Paralegal and Legal Jobs That Don't Require a JD](https://github.com/bellavego/paralegal-jobs-no-jd) · [Public Defender, Prosecutor and Government Attorney Jobs](https://github.com/bellavego/public-defender-government-law-jobs) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs) · [Washington DC Law Jobs](https://github.com/bellavego/dc-law-jobs) · [Chicago Law Jobs](https://github.com/bellavego/chicago-law-jobs) · [Boston Law Jobs](https://github.com/bellavego/boston-law-jobs) · [Texas Law Jobs](https://github.com/bellavego/texas-law-jobs) · [Atlanta Law Jobs](https://github.com/bellavego/atlanta-law-jobs) · [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs) · [California Law Jobs](https://github.com/bellavego/california-law-jobs)
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/entry-level-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**[Which cities have entry-level paralegal jobs open?](https://www.bellavego.com/answers/entry-level-paralegal-jobs-by-city?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.answer)** As of December 31, 2026, BellAveGo lists 53 starter paralegal, legal assistant and case manager jobs at 22 employers, in 47 cities.
 
 ## More closing dates
 
@@ -489,9 +483,17 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | Sacramento - Junior Employment Litigation Associate | Sacramento, CA | 1+ yr | [Opens Jan 1](https://www.bellavego.com/law/entry-level/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3697ff3&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Assistant District Attorney - SAUSA | Madison County, NC | 1+ yr | [Opens Jan 1](https://www.bellavego.com/law/entry-level/criminal-public-defense?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=ecfead4&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 
+## This list in numbers
+
+**1,596 open postings from 412 employers on our board** (1,236 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Marshall Dennehey (52), Morgan and Morgan (39), Greenberg Traurig (37), DLA Piper (28), Morrison Foerster (26), Lewis Brisbois (18). 669 postings state pay and 169 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/entry-level-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
 ## How to read this list
 
-- Sources: employers' and recruiters' own career sites, read once a day. Closed postings drop off at the next update.
+- Sources: employers' own career sites, plus the job page of the National Association for Public Defense, read once a day. Closed postings drop off at the next update.
 - Class year comes from the posting. "(est.)" means our reader found no years of experience in the posting and we estimated them from the title and duties. Check the posting: some ask for more.
 - Pay is shown only when the posting states it, as a yearly figure (internship pay is converted to a yearly rate).
 
