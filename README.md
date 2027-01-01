@@ -4,7 +4,7 @@ Legal roles open to students and new grads or asking for two years or less: para
 
 **1,215 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/entry-level?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 28 newest roles here now ([titles](#new-in-the-last-3-days-28)).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 21 newest roles here now ([titles](#new-in-the-last-3-days-21)).
 
 **Closing in the next 7 days (22 jobs)**
 
@@ -20,7 +20,7 @@ Legal roles open to students and new grads or asking for two years or less: para
 - **Jan 4** · [1L LCLD Scholar (Summer 2027)](https://www.bellavego.com/jobs/hanson-bridgett-1l-lcld-scholar-summer-2027-49aa8e3?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.top-closing) · Hanson Bridgett · San Francisco, CA · $185K yearly rate
 - [More closing dates](#more-closing-dates)
 
-Jump to: [New in the last 3 days (28)](#new-in-the-last-3-days-28)
+Jump to: [New in the last 3 days (21)](#new-in-the-last-3-days-21)
 
 **Newest free jobs**
 
@@ -34,7 +34,7 @@ Jump to: [New in the last 3 days (28)](#new-in-the-last-3-days-28)
 
 **[Which cities have entry-level paralegal jobs open?](https://www.bellavego.com/answers/entry-level-paralegal-jobs-by-city?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.answer)** As of December 31, 2026, BellAveGo lists 53 starter paralegal, legal assistant and case manager jobs at 22 employers, in 47 cities.
 
-**1,596 open postings from 412 employers on our board** (1,243 different jobs; some are posted once per office).
+**1,596 open postings from 412 employers on our board** (1,236 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Marshall Dennehey (52), Morgan and Morgan (39), Greenberg Traurig (37), DLA Piper (28), Morrison Foerster (26), Lewis Brisbois (18). 669 postings state pay and 176 state a closing date.
 
@@ -464,9 +464,9 @@ Dates are the ones employers state in their own postings; most state none. Later
 
 …and 992 more on [BellAveGo](https://www.bellavego.com/law/entry-level?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.more).
 
-**28 newer jobs** open to everyone within 3 days. With a free account you can apply now: [see them](#new-in-the-last-3-days-28).
+**21 newer jobs** open to everyone within 3 days. With a free account you can apply now: [see them](#new-in-the-last-3-days-21).
 
-## New in the last 3 days (28)
+## New in the last 3 days (21)
 
 These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
 
@@ -475,12 +475,9 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | Intake Specialist | Alpharetta, GA | 0-2 yrs (est.) | [Opens Jan 3](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=74a320c&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Litigation Paralegal - Medical Malpractice | Tampa, FL | 1+ yr | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=904dfe0&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | One-year Grant Attorney - Arapahoe Clinic - Denver Housing Unit | Denver, CO | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/real-estate-law?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=2bbd877&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
-| Litigation Paralegal | Chicago, IL | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=7a23e70&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Transaction Assistant - Private Equity | Chicago, IL | 1+ yr | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=86354d0&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
-| Bankruptcy Specialist II | Getzville, NY | 1+ yr | [Opens Jan 2](https://www.bellavego.com/law/entry-level/restructuring-bankruptcy?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=9c763b9&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Pro Bono Scholar - Immigration Unit | Staten Island, NY | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/immigration-law?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=6c8770d&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Staff Attorney - Homeowner Defense Project | Staten Island, NY | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=199d62d&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
-| Trial Attorney | Little Rock, AR | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/plaintiff-side-contingency?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=5a89961&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Legal Administrative Assistant | White Plains, NY | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=db797dc&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Legal Support Assistant (Part-Time) | White Plains, NY | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=04ae5ed&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Post Bar Fellow - Immigration Rights | Oakland, CA | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/immigration-law?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=fe0f2b7&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
@@ -493,12 +490,9 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | Summer Law Clerk | Milton, MA | Internship | [Opens Jan 1](https://www.bellavego.com/law/law-student-programs?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=e525365&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Staff Paralegal Intake & Assessment | Santa Ana, CA | 1+ yr | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=ab35b7c&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Intake Specialist | Kansas City, MO | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=28b83e6&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
-| Litigation Assistant | Andover, MA | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d46afb1&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Legal Assistant (Litigation) | Mt Pleasant, SC | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=5623020&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 | Sacramento - Junior Employment Litigation Associate | Sacramento, CA | 1+ yr | [Opens Jan 1](https://www.bellavego.com/law/entry-level/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3697ff3&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
-| Litigation Operations Support Analyst - Subpoena | Newark, NJ | 1+ yr | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=4554396&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
-
-…and 3 more on [BellAveGo](https://www.bellavego.com/law/entry-level?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.more-new).
+| Assistant District Attorney - SAUSA | Madison County, NC | 1+ yr | [Opens Jan 1](https://www.bellavego.com/law/entry-level/criminal-public-defense?utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=ecfead4&utm_source=github&utm_medium=list&utm_campaign=entry-level-legal-jobs&utm_content=entry-level-legal-jobs.locked-trial) |
 
 ## How to read this list
 
